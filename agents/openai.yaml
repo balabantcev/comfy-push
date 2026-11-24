@@ -1,0 +1,4 @@
+interface:
+  display_name: "Пуш COMFY"
+  short_description: "Персонажі й об’єкти з фірмовим ворсом COMFY"
+  default_prompt: "Використай $comfy-push: створи Пуша або пушевий об’єкт за моїм описом, із референсами та перевіркою результату."

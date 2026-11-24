@@ -1,0 +1,176 @@
+{
+  "created": "2026-11-24",
+  "source_project": "PUSH_generate",
+  "runtime_paths": "Resolve file relative to this manifest; source_project_path is provenance only.",
+  "files": [
+    {
+      "file": "images/ceo-material-master.png",
+      "source_project_path": "outputs/ceo-material-study/01-deep-pile.png",
+      "role": "material-master",
+      "sha256": "0ab851ea92f3bf3ef73a33a15cb83d9c9519a2a1bb3f7e268a58abb5f8217278",
+      "bytes": 1405292,
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transformation": "none; byte-for-byte copy"
+    },
+    {
+      "file": "images/anatomy-front.png",
+      "source_project_path": "materials/п18_.png",
+      "role": "anatomy",
+      "sha256": "14cc568083867263a4449d12897bda9219f63ff343bccd800d22828a855ba1a2",
+      "bytes": 3700461,
+      "size": [
+        3840,
+        2160
+      ],
+      "mode": "RGBA",
+      "transformation": "none; byte-for-byte copy"
+    },
+    {
+      "file": "images/anatomy-open.png",
+      "source_project_path": "materials/п19_.png",
+      "role": "anatomy",
+      "sha256": "786f0d270d73485d0f355365a514141bf8a563ca666a53b16d1d73d25521895f",
+      "bytes": 3821075,
+      "size": [
+        3840,
+        2160
+      ],
+      "mode": "RGBA",
+      "transformation": "none; byte-for-byte copy"
+    },
+    {
+      "file": "images/anatomy-seated.png",
+      "source_project_path": "materials/п8_.png",
+      "role": "seated-anatomy",
+      "sha256": "3d4d5768b2654e8316a402759ba830d07ff5721c3268028185a2115513cc300b",
+      "bytes": 4008878,
+      "size": [
+        3840,
+        2160
+      ],
+      "mode": "RGBA",
+      "transformation": "none; byte-for-byte copy"
+    },
+    {
+      "file": "images/material-plus.png",
+      "source_project_path": "materials/плюсик.png",
+      "role": "material-source",
+      "sha256": "b02dfe358038539e48de9ea3e3139b68ae7138fba76e67df3afc46e574e95103",
+      "bytes": 3288060,
+      "size": [
+        1692,
+        1820
+      ],
+      "mode": "RGBA",
+      "transformation": "none; byte-for-byte copy"
+    },
+    {
+      "file": "images/object-cube.png",
+      "source_project_path": "materials/Куб-загальний.png",
+      "role": "object-geometry",
+      "sha256": "1158734e15e63fa6fa5502f908510a27cf46887a24458ff42226a8064f698b3b",
+      "bytes": 2570523,
+      "size": [
+        1242,
+        1354
+      ],
+      "mode": "RGBA",
+      "transformation": "none; byte-for-byte copy"
+    },
+    {
+      "file": "images/object-ring.png",
+      "source_project_path": "materials/кільце.png",
+      "role": "object-geometry",
+      "sha256": "7b842fa8527aaeafc481516473cd31c5c99c528190ee2fe6dfbb777fcb1711c1",
+      "bytes": 3257577,
+      "size": [
+        1868,
+        1908
+      ],
+      "mode": "RGBA",
+      "transformation": "none; byte-for-byte copy"
+    },
+    {
+      "file": "images/object-mixer.png",
+      "source_project_path": "materials/Міксер.png",
+      "role": "functional-object",
+      "sha256": "d792ed9730b652ab2b36cd40f3472a6c2455e19c126009b222ff7dbda6e819d6",
+      "bytes": 2913676,
+      "size": [
+        1776,
+        1627
+      ],
+      "mode": "RGBA",
+      "transformation": "none; byte-for-byte copy"
+    },
+    {
+      "file": "images/sports-hands.png",
+      "source_project_path": "outputs/comfy-team-lineup/references/hand-shape-reference.png",
+      "role": "hand-shape-only",
+      "sha256": "fada4f260fd456d30f2ef052cf780f0988ebff6fb80b382e038e69d79d784756",
+      "bytes": 443298,
+      "size": [
+        608,
+        596
+      ],
+      "mode": "RGBA",
+      "transformation": "none; byte-for-byte copy"
+    },
+    {
+      "file": "images/sports-kit-lineup.png",
+      "source_project_path": "outputs/comfy-team-lineup/comfy-team-lineup-v6-modern-kit.png",
+      "role": "sports-costumes-only",
+      "sha256": "065ab2cb82f64d28a33fe879360af0da3eed3c842130942886a73ca5d1ef57ae",
+      "bytes": 1770316,
+      "size": [
+        2172,
+        724
+      ],
+      "mode": "RGBA",
+      "transformation": "none; byte-for-byte copy"
+    },
+    {
+      "file": "images/sports-large-head.png",
+      "source_project_path": "outputs/marketing-volleyball/anatomy-revised-v2/01-holding-ball.png",
+      "role": "large-head-support",
+      "sha256": "ff0719820eb63b678cc6759c51f359eee6d6daa6dd9609ca47766cfa2f0598ef",
+      "bytes": 1414473,
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transformation": "none; byte-for-byte copy"
+    },
+    {
+      "file": "images/brandbook-logo-backgrounds.png",
+      "source_project_path": "references/brandbook/13-logo-backgrounds.png",
+      "role": "logo-source",
+      "sha256": "1e23e4a6c28bfa8027c1c87427bc3e198029a0e54388512b582f3cebbb6cc3bf",
+      "bytes": 3435656,
+      "size": [
+        3840,
+        2160
+      ],
+      "mode": "RGBA",
+      "transformation": "none; byte-for-byte copy"
+    },
+    {
+      "file": "images/brandbook-material-layout.png",
+      "source_project_path": "references/brandbook/22-push-material.png",
+      "role": "brandbook-source",
+      "sha256": "4c40e4b683b1c4315536bcae8e30a4c05d20cc0cb2983e91c1c8ed7b0639eb7c",
+      "bytes": 4941006,
+      "size": [
+        3840,
+        2160
+      ],
+      "mode": "RGBA",
+      "transformation": "none; byte-for-byte copy"
+    }
+  ]
+}
